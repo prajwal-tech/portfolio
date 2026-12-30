@@ -80,6 +80,25 @@
     });
 
     // ============================================================================
+    // PROJECT DEEP-DIVE DIALOGS
+    // ============================================================================
+    document.querySelectorAll('[data-dialog-open]').forEach(button => {
+      const dialog = document.getElementById(button.dataset.dialogOpen);
+      if (!(dialog instanceof HTMLDialogElement)) {
+        throw new Error(`Project dialog not found: ${button.dataset.dialogOpen}`);
+      }
+
+      button.addEventListener('click', () => dialog.showModal());
+    });
+
+    document.querySelectorAll('.project-dialog').forEach(dialog => {
+      dialog.querySelector('.project-dialog-close').addEventListener('click', () => dialog.close());
+      dialog.addEventListener('click', event => {
+        if (event.target === dialog) dialog.close();
+      });
+    });
+
+    // ============================================================================
     // SMOOTH SCROLLING FOR ANCHOR LINKS
     // ============================================================================
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
@@ -158,7 +177,7 @@
     // ============================================================================
     // TYPING ANIMATION
     // ============================================================================
-    const roles = ['AI/ML Engineer', 'Software Engineer', 'Forward Deployed Engineer'];
+    const roles = ['AI/ML Engineer','Forward Deployed Engineer','Data Science Enthusiast','Tech Innovator'];
     let roleIndex = 0;
     let charIndex = 0;
     let isTyping = false;

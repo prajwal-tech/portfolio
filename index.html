@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Prajwal N.A - AI/ML Engineer & Software Engineer</title>
-  <meta name="description" content="Portfolio of Prajwal N.A, an Electronics & Communication Engineer and a Masters student in AI for Business Applications specializing in AI, ML, Data Science, and Software Development. Turning Data Into Scalable Solutions.">
+  <title>Prajwal N.A - Software Engineer</title>
+  <meta name="description" content="Portfolio of Prajwal N.A, an Electronics & Communication Engineer and a Masters student in AI for Business Analytics specializing in AI, ML, Data Science, and Software Development. Turning Data Into Scalable Solutions.">
   <meta name="keywords" content="AI Engineer, Machine Learning, Software Engineer, Python, TensorFlow, PyTorch, Data Science">
   <meta name="author" content="Prajwal N.A">
-  <meta property="og:title" content="Prajwal N.A - AI/ML Engineer & Software Engineer">
-  <meta property="og:description" content="Portfolio showcasing expertise in AI, ML, and software development with real-world projects and achievements.">
+  <meta property="og:title" content="Prajwal N.A - Software Engineer">
+  <meta property="og:description" content="Portfolio showcasing expertise in software development with real-world projects and achievements.">
   <meta property="og:image" content="https://example.com/portfolio-preview.jpg">
   <meta property="og:url" content="https://prajwalna.dev">
   <meta name="twitter:card" content="summary_large_image">
@@ -54,7 +54,7 @@
         <div class="role-container">
           <span class="role-text" id="role-text" aria-live="polite"></span>
         </div>
-        <p class="hero-description">AI/ML and software engineer building reliable, data-driven products with Python. I combine machine learning, backend APIs, and data engineering to move ideas from experiment to production. Currently pursuing a Master of Science in AI for Business Applications after completing a B.Tech in Electronics and Communication Engineering with a minor in Computer Science.</p>
+        <p class="hero-description">Hi, I'm Prajwal, a enthusiastic student based in Paris. I like taking an idea all the way from raw data to a working product that people can use.My experience spans LLM chatbots and RAG pipelines, offline speech AI, computer vision and enterprise data integration. I work mainly with Python, SQL, PyTorch. I'm currently pursuing an MSc in AI In Business Analytics at EDC Paris Business School, building on my B.Tech in Electronics and Communication Engineering from PES University. My goal is to build AI that solves real business problems.</p>
         <div class="cta-buttons">
           <a href="#projects" class="btn btn-primary">View Projects</a>
           <a href="#contact" class="btn btn-outline">Let's Connect</a>
@@ -147,7 +147,7 @@
       </div>
       <div class="recruiter-grid">
         <article class="recruiter-panel recruiter-intro">
-          <div class="availability"><span></span> Open to AI/ML, Software Engineering, and Forward Deployed Engineer roles</div>
+          <div class="availability"><span></span> Open to AI/ML, Data Science, and Forward Deployed Engineer roles</div>
           <h3>From model idea to reliable product.</h3>
           <p>I combine machine learning, backend engineering, and data systems to ship solutions that are measurable, maintainable, and ready for real users.</p>
           <div class="quick-links">
@@ -271,7 +271,7 @@
         <article class="education-card">
           <span class="education-label">Current</span>
           <h3>Master of Science</h3>
-          <p>AI for Business Applications</p>
+          <p>AI in Business Analytics</p>
           <span class="education-detail">Applied AI, analytics, and business-focused problem solving</span>
         </article>
         <article class="education-card">
@@ -341,6 +341,7 @@
               <span class="tech-badge">spaCy</span>
             </div>
             <div class="project-links">
+              <button type="button" class="project-link" data-dialog-open="resume-project-dialog" aria-haspopup="dialog">Explore project</button>
               <a href="https://github.com/prajwal-tech/AI-Powered-Resume-Job-Match-Analyze" class="project-link" target="_blank" rel="noopener">View Code</a>
             </div>
           </div>
@@ -369,12 +370,79 @@
               <span class="tech-badge">Data Analytics</span>
             </div>
             <div class="project-links">
+              <button type="button" class="project-link" data-dialog-open="hotel-project-dialog" aria-haspopup="dialog">Explore project</button>
               <a href="https://github.com/prajwal-tech/Hotel-Guest-Stay-Prediction-System-Using-Machine-Learning" class="project-link" target="_blank" rel="noopener">View Code</a>
             </div>
           </div>
         </div>
       </div>
     </section>
+
+    <dialog class="project-dialog" id="resume-project-dialog" aria-labelledby="resume-dialog-title">
+      <div class="project-dialog-content">
+        <div class="project-dialog-header">
+          <div>
+            <p class="section-kicker">Project deep dive / 01</p>
+            <h2 id="resume-dialog-title">AI-Powered Resume Analyzer</h2>
+          </div>
+          <button type="button" class="project-dialog-close" aria-label="Close project details" autofocus>&times;</button>
+        </div>
+        <div class="project-dialog-copy">
+          <article>
+            <h3>The problem</h3>
+            <p>Manually comparing resumes against a job description takes time and makes it harder to spot relevant skills consistently.</p>
+          </article>
+          <article>
+            <h3>The approach</h3>
+            <p>Built a local Python workflow using NLP, machine learning, and spaCy to analyze resume content and surface job-relevant matches.</p>
+          </article>
+        </div>
+        <h3 class="project-flow-heading">How it works</h3>
+        <ol class="project-flow">
+          <li><span>01</span><strong>Resume</strong><small>Provide candidate profile</small></li>
+          <li><span>02</span><strong>Extract</strong><small>Parse useful information</small></li>
+          <li><span>03</span><strong>Match</strong><small>Compare job-relevant skills</small></li>
+          <li><span>04</span><strong>Review</strong><small>Surface a clear match report</small></li>
+        </ol>
+        <div class="project-dialog-footer">
+          <span class="project-dialog-result">Reported outcome <strong>70% less screening time</strong></span>
+          <a href="https://github.com/prajwal-tech/AI-Powered-Resume-Job-Match-Analyze" class="project-link" target="_blank" rel="noopener">View source code <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </dialog>
+
+    <dialog class="project-dialog" id="hotel-project-dialog" aria-labelledby="hotel-dialog-title">
+      <div class="project-dialog-content">
+        <div class="project-dialog-header">
+          <div>
+            <p class="section-kicker">Project deep dive / 02</p>
+            <h2 id="hotel-dialog-title">Hotel Guest Stay Prediction</h2>
+          </div>
+          <button type="button" class="project-dialog-close" aria-label="Close project details" autofocus>&times;</button>
+        </div>
+        <div class="project-dialog-copy">
+          <article>
+            <h3>The problem</h3>
+            <p>Hotel demand planning benefits from forecasts that turn historical guest-stay patterns into practical decisions.</p>
+          </article>
+          <article>
+            <h3>The approach</h3>
+            <p>Engineered features for a Random Forest model, used time-based analytics, and presented predictions in an interactive Jupyter dashboard.</p>
+          </article>
+        </div>
+        <h3 class="project-flow-heading">How it works</h3>
+        <ol class="project-flow">
+          <li><span>01</span><strong>Stay data</strong><small>Review historical patterns</small></li>
+          <li><span>02</span><strong>Features</strong><small>Prepare time-aware inputs</small></li>
+          <li><span>03</span><strong>Forecast</strong><small>Predict guest stays</small></li>
+          <li><span>04</span><strong>Plan</strong><small>Explore results in dashboard</small></li>
+        </ol>
+        <div class="project-dialog-footer">
+          <span class="project-dialog-result">Reported outcome <strong>85% accuracy</strong></span>
+          <a href="https://github.com/prajwal-tech/Hotel-Guest-Stay-Prediction-System-Using-Machine-Learning" class="project-link" target="_blank" rel="noopener">View source code <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </dialog>
 
     <section id="lab" class="section lab-section">
       <div class="section-header">
